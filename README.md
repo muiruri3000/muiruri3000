@@ -25,16 +25,15 @@ Built from real property-management operations with double-entry accounting inte
 - **Governed AI (MCP):** In-process Model Context Protocol server exposing operational and financial modules to a React web assistant and a zero-dependency `stdio` bridge for Claude Desktop.
 - **Zero-Trust Multi-Tenancy & Anti-Hallucination:** Django ORM-level tenant isolation, short-lived HMAC actor tokens, live DB role re-verification, and a deterministic financial grounding engine that verifies monetary figures against live ledger snapshots before output.
 
-```mermaid
-flowchart LR
-    M["M-Pesa C2B / KCB API"] --> API["Django Backend & Double-Entry Ledger"]
-    Cron["Cron Scheduler"] --> SMS["SMS Reminders & PDF Receipt Links"]
-    API --> DB[("PostgreSQL (Multi-Tenant)")]
-    API --> SMS
-    API --> MCP["In-Process MCP Server + Financial Grounding"]
-    MCP --> Web["React Web Assistant"]
-    MCP --> Claude["Claude Desktop (stdio)"]
-```
+<p align="center">
+  <img src="assets/rentflow-architecture.jpg" alt="RentFlow System Architecture" width="820" />
+</p>
+
+<p align="center">
+  <img src="assets/rentflow-dashboard.png" alt="RentFlow Dashboard" width="48%" />
+  &nbsp;
+  <img src="assets/rentflow-ai-assistant.png" alt="RentFlow Governed AI Assistant" width="48%" />
+</p>
 
 ---
 
