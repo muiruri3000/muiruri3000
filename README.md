@@ -44,14 +44,15 @@ Built from real property-management operations with double-entry accounting inte
 Cloud-native community football platform supporting 40–50 active players with automated league tables, Golden Boot/assists/weekly MVP leaderboards, category-based team generation, and an interactive tactical pitch.
 - **CI/CD & Container Operations:** Automated builds via **GitHub Actions** pushed to **GHCR**, deployed on a Linux VPS running **Kubernetes (`k3s`)**, **Traefik** (HTTPS ingress), and persistent volumes.
 
-```mermaid
-flowchart LR
-    Git["GitHub Push"] --> GA["GitHub Actions CI/CD"]
-    GA --> GHCR["GHCR (Container Images)"]
-    GHCR --> K3s["Linux VPS · Kubernetes (k3s)"]
-    User["Players & Coaches"] --> Traefik["Traefik (HTTPS Ingress)"] --> K3s
-    K3s --> PG[("PostgreSQL + Persistent Storage")]
-```
+<p align="center">
+  <img src="assets/ruirutitans-architecture.jpg" alt="Ruiru Titans Cloud-Native Deployment Architecture" width="820" />
+</p>
+
+<p align="center">
+  <img src="assets/ruirutitans-home.png" alt="Ruiru Titans Club Portal" width="48%" />
+  &nbsp;
+  <img src="assets/ruirutitans-table.png" alt="Ruiru Titans Live League Standings" width="48%" />
+</p>
 
 ---
 
