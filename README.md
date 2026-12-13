@@ -58,7 +58,7 @@ Cloud-native community football platform supporting 40–50 active players with 
 
 ## AWS Cloud, IaC & Observability Highlights
 - **High Availability & Auto Scaling:** Reusable AMIs, Launch Templates, Application Load Balancer (ALB), and Multi-AZ Auto Scaling Groups in private subnets triggered by CloudWatch CPU alarms, validated under load testing.
-- **Infrastructure as Code & Multi-AZ RDS:** Segmented VPCs (public/private subnets, Internet Gateway, route tables, least-privilege Security Groups) provisioned via **AWS CloudFormation**, integrated with **Multi-AZ Amazon RDS MySQL** for automatic failover.
+- **Infrastructure as Code & Multi-AZ RDS:** Segmented VPCs (public/private subnets, Internet Gateway, route tables, least-privilege Security Groups) provisioned via **Terraform** and **AWS CloudFormation**, integrated with **Multi-AZ Amazon RDS MySQL** for automatic failover.
 - **Observability & Alerting:** Real-time **AWS CloudWatch** dashboards and CPU threshold alarms wired to **Amazon SNS**, alongside **Prometheus** and **Grafana** for metrics and monitoring.
 
 ---
@@ -68,7 +68,7 @@ Cloud-native community football platform supporting 40–50 active players with 
 | Area | Technologies |
 | :--- | :--- |
 | **Backend & Web** | Python, Django, Django REST Framework, React, REST APIs, Multi-Tenant Architecture |
-| **Cloud (AWS)** | EC2, RDS (Multi-AZ), S3, Lambda, ECS, EKS, VPC, ALB, ASG, CloudFormation (IaC), SNS, IAM |
+| **Cloud (AWS) & IaC** | EC2, RDS (Multi-AZ), S3, Lambda, ECS, EKS, VPC, ALB, ASG, Terraform, CloudFormation, SNS, IAM |
 | **DevOps & Infra** | Docker, Kubernetes (`k3s`), GitHub Actions, GHCR, Traefik, Linux, Windows |
 | **Observability** | Prometheus, Grafana, AWS CloudWatch |
 | **Databases & AI** | PostgreSQL, MySQL, MongoDB, Model Context Protocol (MCP), LLM APIs |
