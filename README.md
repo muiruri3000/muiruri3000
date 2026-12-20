@@ -4,6 +4,7 @@
 📍 Nairobi, Kenya (`UTC+3` — full working-hours overlap with UK & Europe)  
 🌍 Open to **EMEA / Global Remote** roles and **Europe / Australia** opportunities
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-muiruri.top-1e3a8a?style=flat-square&logo=googlechrome&logoColor=white)](https://muiruri.top)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muiruri-joseph-a7190b60)
 [![Email](https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:joseph.m.muiruri094@gmail.com)
 
@@ -37,15 +38,17 @@ Built from real property-management operations with double-entry accounting inte
 
 ---
 
-### 2. Ruiru Titans — Football Operations & Competition Platform
-🔗 **Live:** [ruirutitans.com](https://www.ruirutitans.com)  
-**Stack:** `Python` · `Django` · `React` · `PostgreSQL` · `Docker` · `Kubernetes (k3s)` · `Traefik` · `GitHub Actions` · `GHCR`
+### 2. Ruiru Titans & Multi-App Kubernetes (k3s) GitOps Platform
+🔗 **Live:** [ruirutitans.com](https://www.ruirutitans.com) · [muiruri.top](https://muiruri.top)  
+**Stack:** `Python` · `Django` · `React` · `Next.js` · `MySQL` · `Docker` · `Kubernetes (k3s)` · `Helm` · `Argo CD` · `Traefik` · `Cloudflare` · `Prometheus` · `Blackbox Exporter` · `Grafana` · `GitHub Actions` · `GHCR`
 
-Cloud-native community football platform supporting 40–50 active players with automated league tables, Golden Boot/assists/weekly MVP leaderboards, category-based team generation, and an interactive tactical pitch.
-- **CI/CD & Container Operations:** Automated builds via **GitHub Actions** pushed to **GHCR**, deployed on a Linux VPS running **Kubernetes (`k3s`)**, **Traefik** (HTTPS ingress), and persistent volumes.
+Cloud-native community football platform supporting 40–50 active players (automated league tables, Golden Boot/assists/weekly MVP leaderboards, category-based team generation, interactive tactical pitch) running alongside my portfolio on a self-managed multi-namespace Kubernetes (`k3s`) cluster:
+- **Edge Security & Multi-App Routing:** Isolated namespaces (`ruirutitans`, `portfolio`, `monitoring`, `argocd`) behind **Cloudflare Edge** (`Full (strict)` Origin TLS) and **Traefik** host-based Ingress on a single Linux VPS, with persistent volumes and nightly MySQL backup CronJobs.
+- **GitOps CI/CD (Argo CD):** **GitHub Actions** tests, builds, and pushes SHA-tagged images to **GHCR** and auto-bumps `k8s/` manifest tags, synced continuously by **Argo CD** (`selfHeal: true`, `prune: false`) for zero-downtime rollouts.
+- **Observability & Alerting:** Resource-tuned Helm stack (**Prometheus**, **Blackbox Exporter**, **Node Exporter**, **Grafana**) with 15-day retention, 30s external HTTPS and internal `/healthz` probes, and **Grafana Unified Alerting** over Gmail SMTP.
 
 <p align="center">
-  <img src="assets/ruirutitans-architecture.jpg" alt="Ruiru Titans Cloud-Native Deployment Architecture" width="820" />
+  <img src="assets/ruirutitans-architecture.jpg" alt="Kubernetes (k3s) GitOps and Observability Architecture" width="820" />
 </p>
 
 <p align="center">
@@ -67,10 +70,10 @@ Cloud-native community football platform supporting 40–50 active players with 
 
 | Area | Technologies |
 | :--- | :--- |
-| **Backend & Web** | Python, Django, Django REST Framework, React, REST APIs, Multi-Tenant Architecture |
+| **Backend & Web** | Python, Django, Django REST Framework, React, Next.js, TypeScript, REST APIs, Multi-Tenant Architecture |
 | **Cloud (AWS) & IaC** | EC2, RDS (Multi-AZ), S3, Lambda, ECS, EKS, VPC, ALB, ASG, Terraform, CloudFormation, SNS, IAM |
-| **DevOps & Infra** | Docker, Kubernetes (`k3s`), GitHub Actions, GHCR, Traefik, Linux, Windows |
-| **Observability** | Prometheus, Grafana, AWS CloudWatch |
+| **DevOps, GitOps & Infra** | Docker, Kubernetes (`k3s`), Helm, Argo CD (GitOps), GitHub Actions, GHCR, Traefik, Cloudflare (DNS & Origin TLS), Linux, Windows |
+| **Observability** | Prometheus, Blackbox Exporter, Grafana (Unified Alerting & SMTP), Node Exporter, AWS CloudWatch |
 | **Databases & AI** | PostgreSQL, MySQL, MongoDB, Model Context Protocol (MCP), LLM APIs |
 
 **Certifications:**
