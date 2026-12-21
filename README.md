@@ -52,6 +52,10 @@ Cloud-native community football platform supporting 40–50 active players (auto
 </p>
 
 <p align="center">
+  <img src="assets/k3s-ai-observability-logging.jpg" alt="Multi-App AI Observability and Capped Centralized Logging Architecture" width="820" />
+</p>
+
+<p align="center">
   <img src="assets/ruirutitans-home.png" alt="Ruiru Titans Club Portal" width="48%" />
   &nbsp;
   <img src="assets/ruirutitans-table.png" alt="Ruiru Titans Live League Standings" width="48%" />
