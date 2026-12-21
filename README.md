@@ -40,12 +40,12 @@ Built from real property-management operations with double-entry accounting inte
 
 ### 2. Ruiru Titans & Multi-App Kubernetes (k3s) GitOps Platform
 🔗 **Live:** [ruirutitans.com](https://www.ruirutitans.com) · [muiruri.top](https://muiruri.top)  
-**Stack:** `Python` · `Django` · `React` · `Next.js` · `MySQL` · `Docker` · `Kubernetes (k3s)` · `Helm` · `Argo CD` · `Traefik` · `Cloudflare` · `Prometheus` · `Blackbox Exporter` · `Grafana` · `GitHub Actions` · `GHCR`
+**Stack:** `Python` · `Django` · `React` · `Next.js` · `MySQL` · `Docker` · `Kubernetes (k3s)` · `Helm` · `Argo CD` · `Traefik` · `Cloudflare` · `Prometheus` · `Blackbox Exporter` · `Grafana` · `Loki & Promtail` · `OpenTelemetry` · `GitHub Actions` · `GHCR`
 
 Cloud-native community football platform supporting 40–50 active players (automated league tables, Golden Boot/assists/weekly MVP leaderboards, category-based team generation, interactive tactical pitch) running alongside my portfolio on a self-managed multi-namespace Kubernetes (`k3s`) cluster:
 - **Edge Security & Multi-App Routing:** Isolated namespaces (`ruirutitans`, `portfolio`, `monitoring`, `argocd`) behind **Cloudflare Edge** (`Full (strict)` Origin TLS) and **Traefik** host-based Ingress on a single Linux VPS, with persistent volumes and nightly MySQL backup CronJobs.
 - **GitOps CI/CD (Argo CD):** **GitHub Actions** tests, builds, and pushes SHA-tagged images to **GHCR** and auto-bumps `k8s/` manifest tags, synced continuously by **Argo CD** (`selfHeal: true`, `prune: false`) for zero-downtime rollouts.
-- **Observability & Alerting:** Resource-tuned Helm stack (**Prometheus**, **Blackbox Exporter**, **Node Exporter**, **Grafana**) with 15-day retention, 30s external HTTPS and internal `/healthz` probes, and **Grafana Unified Alerting** over Gmail SMTP.
+- **Multi-App AI Observability & Capped Centralized Logging:** Resource-tuned Helm stack (**Prometheus**, **Blackbox Exporter**, **Grafana** with Gmail SMTP Unified Alerting, and capped **Grafana Loki + Promtail** with `7d`/`3Gi` retention) plus a plug-and-play multi-app AI observability layer (cluster-wide `ServiceMonitor` auto-discovery, standardized `ai_*`/`mcp_*` metrics, fail-open **OpenTelemetry GenAI** tracing, immutable `AIExecutionLog`, and CI golden eval gates).
 
 <p align="center">
   <img src="assets/ruirutitans-architecture.jpg" alt="Kubernetes (k3s) GitOps and Observability Architecture" width="820" />
@@ -73,8 +73,8 @@ Cloud-native community football platform supporting 40–50 active players (auto
 | **Backend & Web** | Python, Django, Django REST Framework, React, Next.js, TypeScript, REST APIs, Multi-Tenant Architecture |
 | **Cloud (AWS) & IaC** | EC2, RDS (Multi-AZ), S3, Lambda, ECS, EKS, VPC, ALB, ASG, Terraform, CloudFormation, SNS, IAM |
 | **DevOps, GitOps & Infra** | Docker, Kubernetes (`k3s`), Helm, Argo CD (GitOps), GitHub Actions, GHCR, Traefik, Cloudflare (DNS & Origin TLS), Linux, Windows |
-| **Observability** | Prometheus, Blackbox Exporter, Grafana (Unified Alerting & SMTP), Node Exporter, AWS CloudWatch |
-| **Databases & AI** | PostgreSQL, MySQL, MongoDB, Model Context Protocol (MCP), LLM APIs |
+| **Observability** | Prometheus, Blackbox Exporter, Grafana (Unified Alerting & SMTP), Grafana Loki & Promtail, OpenTelemetry, Node Exporter, AWS CloudWatch |
+| **Databases & AI** | PostgreSQL, MySQL, MongoDB, Model Context Protocol (MCP), LLM APIs, Deterministic Grounding, AI Golden Evals |
 
 **Certifications:**
 - **AWS Certified Solutions Architect – Associate** (2025)
