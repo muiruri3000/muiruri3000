@@ -61,6 +61,16 @@ Cloud-native community football platform supporting 40–50 active players (auto
   <img src="assets/ruirutitans-table.png" alt="Ruiru Titans Live League Standings" width="48%" />
 </p>
 
+<p align="center">
+  <img src="assets/k3s-argocd-topology.png" alt="Argo CD Live Kubernetes Topology (IP Masked)" width="820" />
+</p>
+
+<p align="center">
+  <img src="assets/k3s-grafana-ai-observability.png" alt="Grafana Multi-App AI and MCP Observability Dashboard" width="48%" />
+  &nbsp;
+  <img src="assets/k3s-grafana-k8s-metrics.png" alt="Grafana Kubernetes Namespace Resource Monitoring" width="48%" />
+</p>
+
 ---
 
 ## AWS Cloud, IaC & Observability Highlights
