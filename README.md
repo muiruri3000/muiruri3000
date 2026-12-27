@@ -79,6 +79,7 @@ Cloud-native community football platform supporting 40–50 active players (auto
 
 ## Technical Writing & Incident Postmortems
 Read full engineering deep-dives on [muiruri.top/articles/](https://muiruri.top/articles/):
+- [What Actually Helps Websites and Posts Rank High on Google (Beyond Basic SEO)](https://muiruri.top/articles/how-websites-rank-high-on-google/)
 - [Adding Free Google Sign-In to Next.js & Kubernetes (k3s): Real Production Bugs and Fixes](https://muiruri.top/articles/google-oauth-nextjs-k3s-production-lessons/)
 - [Why One Expired Token Took Down Production (503): Lessons From k3s, GHCR & Argo CD](https://muiruri.top/articles/k3s-expired-ghcr-secret-503-postmortem/)
 - [Beyond Meta Tags: Technical SEO, Security Hardening & Agentic Discovery in Production](https://muiruri.top/articles/beyond-meta-tags-technical-seo-agentic-discovery/)
