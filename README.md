@@ -4,7 +4,8 @@
 📍 Nairobi, Kenya (`UTC+3` — full working-hours overlap with UK & Europe)  
 🌍 Open to **EMEA / Global Remote** roles and **Europe / Australia** opportunities
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-muiruri.top-1e3a8a?style=flat-square&logo=googlechrome&logoColor=white)](https://muiruri.top)
+[![Portfolio](https://img.shields.io/badge/Portfolio-muiruri.top-1e3a8a?style=flat-square&logo=googlechrome&logoColor=white)](https://muiruri.top/)
+[![Articles](https://img.shields.io/badge/Articles-muiruri.top%2Farticles-0f766e?style=flat-square&logo=readthedocs&logoColor=white)](https://muiruri.top/articles/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muiruri-joseph-a7190b60)
 [![Email](https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:joseph.m.muiruri094@gmail.com)
 
@@ -18,7 +19,7 @@ I design, containerize, and operate production web, automation, and AI systems e
 ## Featured Production Systems
 
 ### 1. RentFlow — Multi-Tenant Property Management & Governed AI Platform
-🔗 **Live:** [telmacsolutions.co.ke](https://www.telmacsolutions.co.ke)  
+🔗 **Live:** [telmacsolutions.co.ke](https://www.telmacsolutions.co.ke/) · [Case Study](https://muiruri.top/)  
 **Stack:** `Python` · `Django` · `React` · `PostgreSQL` · `Model Context Protocol (MCP)` · `LLM APIs` · `Cron` · `M-Pesa C2B`
 
 Built from real property-management operations with double-entry accounting integrity and production automation:
@@ -39,7 +40,7 @@ Built from real property-management operations with double-entry accounting inte
 ---
 
 ### 2. Ruiru Titans & Multi-App Kubernetes (k3s) GitOps Platform
-🔗 **Live:** [ruirutitans.com](https://www.ruirutitans.com) · [muiruri.top](https://muiruri.top)  
+🔗 **Live:** [ruirutitans.com](https://ruirutitans.com/) · [muiruri.top](https://muiruri.top/)  
 **Stack:** `Python` · `Django` · `React` · `Next.js` · `MySQL` · `Docker` · `Kubernetes (k3s)` · `Helm` · `Argo CD` · `Traefik` · `Cloudflare` · `Prometheus` · `Blackbox Exporter` · `Grafana` · `Loki & Promtail` · `OpenTelemetry` · `GitHub Actions` · `GHCR`
 
 Cloud-native community football platform supporting 40–50 active players (automated league tables, Golden Boot/assists/weekly MVP leaderboards, category-based team generation, interactive tactical pitch) running alongside my portfolio on a self-managed multi-namespace Kubernetes (`k3s`) cluster:
@@ -70,6 +71,17 @@ Cloud-native community football platform supporting 40–50 active players (auto
   &nbsp;
   <img src="assets/k3s-grafana-k8s-metrics.png" alt="Grafana Kubernetes Namespace Resource Monitoring" width="48%" />
 </p>
+
+---
+
+## Featured Production Systems — Additional Platform
+- **CleaHub Marketplace** ([cleahub.co.ke](https://cleahub.co.ke/)) — Multi-tenant repairs, retail POS, and boda boda dispatch SaaS built with Django, React, and PostgreSQL.
+
+## Technical Writing & Incident Postmortems
+Read full engineering deep-dives on [muiruri.top/articles/](https://muiruri.top/articles/):
+- [Why One Expired Token Took Down Production (503): Lessons From k3s, GHCR & Argo CD](https://muiruri.top/articles/k3s-expired-ghcr-secret-503-postmortem/)
+- [Beyond Meta Tags: Technical SEO, Security Hardening & Agentic Discovery in Production](https://muiruri.top/articles/beyond-meta-tags-technical-seo-agentic-discovery/)
+- [Agentic AI Web Readiness: Why 4/4 Agentic Browsing Matters for Modern Businesses](https://muiruri.top/articles/agentic-ai-web-readiness-standard/)
 
 ---
 
