@@ -9,6 +9,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muiruri-joseph-a7190b60)
 [![Email](https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:joseph.m.muiruri094@gmail.com)
 
+💼 **Work with me:** Explore my [services & capabilities](https://muiruri.top/capabilities/) or [get in touch](https://muiruri.top/contact/) for freelance gigs, k3s/Cloudflare setups, SEO audits, or governed AI/MCP builds.
+
 ---
 
 ### What I Build
